@@ -16,3 +16,10 @@ for (const link of document.querySelectorAll("a.suur")) {
 pilt.addEventListener("click", () => pilt.classList.toggle("sees"));
 vaatur.querySelector("button").addEventListener("click", () => vaatur.close());
 vaatur.addEventListener("close", () => pilt.removeAttribute("src"));
+
+// Nool üles: ilmub, kui sisukord on läbi keritud, ja viib sisukorra juurde tagasi.
+const ules = document.querySelector(".ules");
+const sisukord = document.getElementById("sisukord");
+const naita = () => ules.classList.toggle("nahtav", sisukord.getBoundingClientRect().bottom < 0);
+addEventListener("scroll", naita, { passive: true });
+naita();

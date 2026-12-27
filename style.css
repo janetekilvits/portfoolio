@@ -1,7 +1,7 @@
 @font-face{font-family:Urbanist;src:url(font/urbanist.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"JetBrains Mono";src:url(font/jetbrains-mono.woff2) format("woff2");font-weight:100 800;font-display:swap}
 :root{--tint:#231f20;--hall:#5f6064;--tume:#383838;--varv:#231f20;--serv:max(20px,4vw)}
-.dirhami{--varv:#66745a}.linnasaun{--varv:#a35524}.bloom{--varv:#a0627a}.varikatus{--varv:#77797c}.kaeline{--varv:#5e7a8c}
+.soolakristall{--varv:#8c6f42}.dirhami{--varv:#66745a}.linnasaun{--varv:#a35524}.bloom{--varv:#a0627a}.varikatus{--varv:#77797c}.kaeline{--varv:#5e7a8c}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:56px;-webkit-text-size-adjust:100%}
 body{margin:0;background:#fff;color:var(--tint);font:400 1.0625rem/1.55 Urbanist,system-ui,sans-serif}
@@ -65,6 +65,7 @@ img{display:block;width:100%;height:auto}
 .dirhami .lehvik img{object-position:62% 50%}
 .linnasaun .lehvik img{object-position:54% 50%}
 .bloom .lehvik img{object-position:8% 50%}
+.soolakristall .lehvik img{object-position:30% 50%}
 .suur{display:block;cursor:zoom-in}
 figcaption{margin-top:8px;font-weight:400;font-size:.9375rem;color:var(--hall);text-align:right}
 
@@ -126,3 +127,9 @@ dialog p{min-height:44px;padding:10px 20px;text-align:center}
 .minust a,footer a{display:inline-block;padding-block:10px}
 .minust h2+p{margin-top:8px;margin-bottom:-2px}
 .syn{color:var(--hall)}
+
+.ules{position:fixed;right:max(16px,2vw);bottom:max(16px,2vw);z-index:15;display:grid;place-items:center;width:48px;height:48px;background:var(--tume);color:#fff;box-shadow:0 0 0 1px rgba(255,255,255,.45);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .25s,transform .25s,visibility .25s}
+.ules.nahtav{opacity:1;visibility:visible;transform:none}
+.ules:hover{background:#000}
+.ules:focus-visible{outline-color:var(--tume)}
+@media(prefers-reduced-motion:reduce){.ules{transition:none}}
